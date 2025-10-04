@@ -1,0 +1,2274 @@
+[
+  {
+    "provinsi": "ACEH",
+    "provValue": "c4ca4238a0b923820dcc509a6f75849b",
+    "kotaKab": [
+      {
+        "name": "KAB. ACEH BARAT",
+        "value": "c4ca4238a0b923820dcc509a6f75849b"
+      },
+      {
+        "name": "KAB. ACEH BARAT DAYA",
+        "value": "c81e728d9d4c2f636f067f89cc14862c"
+      },
+      {
+        "name": "KAB. ACEH BESAR",
+        "value": "eccbc87e4b5ce2fe28308fd9f2a7baf3"
+      },
+      {
+        "name": "KAB. ACEH JAYA",
+        "value": "a87ff679a2f3e71d9181a67b7542122c"
+      },
+      {
+        "name": "KAB. ACEH SELATAN",
+        "value": "e4da3b7fbbce2345d7772b0674a318d5"
+      },
+      {
+        "name": "KAB. ACEH SINGKIL",
+        "value": "1679091c5a880faf6fb5e6087eb1b2dc"
+      },
+      {
+        "name": "KAB. ACEH TAMIANG",
+        "value": "8f14e45fceea167a5a36dedd4bea2543"
+      },
+      {
+        "name": "KAB. ACEH TENGAH",
+        "value": "c9f0f895fb98ab9159f51fd0297e236d"
+      },
+      {
+        "name": "KAB. ACEH TENGGARA",
+        "value": "45c48cce2e2d7fbdea1afc51c7c6ad26"
+      },
+      {
+        "name": "KAB. ACEH TIMUR",
+        "value": "d3d9446802a44259755d38e6d163e820"
+      },
+      {
+        "name": "KAB. ACEH UTARA",
+        "value": "6512bd43d9caa6e02c990b0a82652dca"
+      },
+      {
+        "name": "KAB. BENER MERIAH",
+        "value": "c20ad4d76fe97759aa27a0c99bff6710"
+      },
+      {
+        "name": "KAB. BIREUEN",
+        "value": "c51ce410c124a10e0db5e4b97fc2af39"
+      },
+      {
+        "name": "KAB. GAYO LUES",
+        "value": "aab3238922bcc25a6f606eb525ffdc56"
+      },
+      {
+        "name": "KAB. NAGAN RAYA",
+        "value": "9bf31c7ff062936a96d3c8bd1f8f2ff3"
+      },
+      {
+        "name": "KAB. PIDIE",
+        "value": "c74d97b01eae257e44aa9d5bade97baf"
+      },
+      {
+        "name": "KAB. PIDIE JAYA",
+        "value": "70efdf2ec9b086079795c442636b55fb"
+      },
+      {
+        "name": "KAB. SIMEULUE",
+        "value": "6f4922f45568161a8cdf4ad2299f6d23"
+      },
+      {
+        "name": "KOTA BANDA ACEH",
+        "value": "1f0e3dad99908345f7439f8ffabdffc4"
+      },
+      {
+        "name": "KOTA LANGSA",
+        "value": "98f13708210194c475687be6106a3b84"
+      },
+      {
+        "name": "KOTA LHOKSEUMAWE",
+        "value": "3c59dc048e8850243be8079a5c74d079"
+      },
+      {
+        "name": "KOTA SABANG",
+        "value": "b6d767d2f8ed5d21a44b0e5886680cb9"
+      },
+      {
+        "name": "KOTA SUBULUSSALAM",
+        "value": "37693cfc748049e45d87b8c7d8b9aacd"
+      }
+    ]
+  },
+  {
+    "provinsi": "SUMATERA UTARA",
+    "provValue": "c81e728d9d4c2f636f067f89cc14862c",
+    "kotaKab": [
+      {
+        "name": "KAB. ASAHAN",
+        "value": "1ff1de774005f8da13f42943881c655f"
+      },
+      {
+        "name": "KAB. BATU BARA",
+        "value": "8e296a067a37563370ded05f5a3bf3ec"
+      },
+      {
+        "name": "KAB. DAIRI",
+        "value": "4e732ced3463d06de0ca9a15b6153677"
+      },
+      {
+        "name": "KAB. DELI SERDANG",
+        "value": "02e74f10e0327ad868d138f2b4fdd6f0"
+      },
+      {
+        "name": "KAB. HUMBANG HASUNDUTAN",
+        "value": "33e75ff09dd601bbe69f351039152189"
+      },
+      {
+        "name": "KAB. KARO",
+        "value": "6ea9ab1baa0efb9e19094440c317e21b"
+      },
+      {
+        "name": "KAB. LABUHANBATU",
+        "value": "34173cb38f07f89ddbebc2ac9128303f"
+      },
+      {
+        "name": "KAB. LABUHANBATU SELATAN",
+        "value": "c16a5320fa475530d9583c34fd356ef5"
+      },
+      {
+        "name": "KAB. LABUHANBATU UTARA",
+        "value": "6364d3f0f495b6ab9dcf8d3b5c6e0b01"
+      },
+      {
+        "name": "KAB. LANGKAT",
+        "value": "182be0c5cdcd5072bb1864cdee4d3d6e"
+      },
+      {
+        "name": "KAB. MANDAILING NATAL",
+        "value": "e369853df766fa44e1ed0ff613f563bd"
+      },
+      {
+        "name": "KAB. NIAS",
+        "value": "1c383cd30b7c298ab50293adfecb7b18"
+      },
+      {
+        "name": "KAB. NIAS BARAT",
+        "value": "19ca14e7ea6328a42e0eb13d585e4c22"
+      },
+      {
+        "name": "KAB. NIAS SELATAN",
+        "value": "a5bfc9e07964f8dddeb95fc584cd965d"
+      },
+      {
+        "name": "KAB. NIAS UTARA",
+        "value": "a5771bce93e200c36f7cd9dfd0e5deaa"
+      },
+      {
+        "name": "KAB. PADANG LAWAS",
+        "value": "d67d8ab4f4c10bf22aa353e27879133c"
+      },
+      {
+        "name": "KAB. PADANG LAWAS UTARA",
+        "value": "d645920e395fedad7bbbed0eca3fe2e0"
+      },
+      {
+        "name": "KAB. PAKPAK BHARAT",
+        "value": "3416a75f4cea9109507cacd8e2f2aefc"
+      },
+      {
+        "name": "KAB. SAMOSIR",
+        "value": "a1d0c6e83f027327d8461063f4ac58a6"
+      },
+      {
+        "name": "KAB. SERDANG BEDAGAI",
+        "value": "17e62166fc8586dfa4d1bc0e1742c08b"
+      },
+      {
+        "name": "KAB. SIMALUNGUN",
+        "value": "f7177163c833dff4b38fc8d2872f1ec6"
+      },
+      {
+        "name": "KAB. TAPANULI SELATAN",
+        "value": "6c8349cc7260ae62e3b1396831a8398f"
+      },
+      {
+        "name": "KAB. TAPANULI TENGAH",
+        "value": "d9d4f495e875a2e075a1a4a6e1b9770f"
+      },
+      {
+        "name": "KAB. TAPANULI UTARA",
+        "value": "67c6a1e7ce56d3d6fa748ab6d9af3fd7"
+      },
+      {
+        "name": "KAB. TOBA SAMOSIR",
+        "value": "642e92efb79421734881b53e1e1b18b6"
+      },
+      {
+        "name": "KOTA BINJAI",
+        "value": "f457c545a9ded88f18ecee47145a72c0"
+      },
+      {
+        "name": "KOTA GUNUNGSITOLI",
+        "value": "c0c7c76d30bd3dcaefc96f40275bdc0a"
+      },
+      {
+        "name": "KOTA MEDAN",
+        "value": "2838023a778dfaecdc212708f721b788"
+      },
+      {
+        "name": "KOTA PADANGSIDEMPUAN",
+        "value": "9a1158154dfa42caddbd0694a4e9bdc8"
+      },
+      {
+        "name": "KOTA PEMATANGSIANTAR",
+        "value": "d82c8d1619ad8176d665453cfb2e55f0"
+      },
+      {
+        "name": "KOTA SIBOLGA",
+        "value": "a684eceee76fc522773286a895bc8436"
+      },
+      {
+        "name": "KOTA TANJUNGBALAI",
+        "value": "b53b3a3d6ab90ce0268229151c9bde11"
+      },
+      {
+        "name": "KOTA TEBING TINGGI",
+        "value": "9f61408e3afb633e50cdf1b20de6f466"
+      }
+    ]
+  },
+  {
+    "provinsi": "SUMATERA BARAT",
+    "provValue": "eccbc87e4b5ce2fe28308fd9f2a7baf3",
+    "kotaKab": [
+      {
+        "name": "KAB. AGAM",
+        "value": "72b32a1f754ba1c09b3695e0cb6cde7f"
+      },
+      {
+        "name": "KAB. DHARMASRAYA",
+        "value": "66f041e16a60928b05a7e228a89c3799"
+      },
+      {
+        "name": "KAB. KEPULAUAN MENTAWAI",
+        "value": "093f65e080a295f8076b1c5722a46aa2"
+      },
+      {
+        "name": "KAB. LIMA PULUH KOTA",
+        "value": "072b030ba126b2f4b2374f342be9ed44"
+      },
+      {
+        "name": "KAB. PADANG PARIAMAN",
+        "value": "7f39f8317fbdb1988ef4c628eba02591"
+      },
+      {
+        "name": "KAB. PASAMAN",
+        "value": "44f683a84163b3523afe57c2e008bc8c"
+      },
+      {
+        "name": "KAB. PASAMAN BARAT",
+        "value": "03afdbd66e7929b125f8597834fa83a4"
+      },
+      {
+        "name": "KAB. PESISIR SELATAN",
+        "value": "ea5d2f1c4608232e07d3aa3d998e5135"
+      },
+      {
+        "name": "KAB. SIJUNJUNG",
+        "value": "fc490ca45c00b1249bbe3554a4fdf6fb"
+      },
+      {
+        "name": "KAB. SOLOK",
+        "value": "3295c76acbf4caaed33c36b1b5fc2cb1"
+      },
+      {
+        "name": "KAB. SOLOK SELATAN",
+        "value": "735b90b4568125ed6c3f678819b6e058"
+      },
+      {
+        "name": "KAB. TANAH DATAR",
+        "value": "a3f390d88e4c41f2747bfa2f1b5f87db"
+      },
+      {
+        "name": "KOTA BUKITTINGGI",
+        "value": "14bfa6bb14875e45bba028a21ed38046"
+      },
+      {
+        "name": "KOTA PADANG",
+        "value": "7cbbc409ec990f19c78c75bd1e06f215"
+      },
+      {
+        "name": "KOTA PADANGPANJANG",
+        "value": "e2c420d928d4bf8ce0ff2ec19b371514"
+      },
+      {
+        "name": "KOTA PARIAMAN",
+        "value": "32bb90e8976aab5298d5da10fe66f21d"
+      },
+      {
+        "name": "KOTA PAYAKUMBUH",
+        "value": "d2ddea18f00665ce8623e36bd4e3c7c5"
+      },
+      {
+        "name": "KOTA SAWAHLUNTO",
+        "value": "ad61ab143223efbc24c7d2583be69251"
+      },
+      {
+        "name": "KOTA SOLOK",
+        "value": "d09bf41544a3365a46c9077ebb5e35c3"
+      }
+    ]
+  },
+  {
+    "provinsi": "RIAU",
+    "provValue": "a87ff679a2f3e71d9181a67b7542122c",
+    "kotaKab": [
+      {
+        "name": "KAB. BENGKALIS",
+        "value": "fbd7939d674997cdb4692d34de8633c4"
+      },
+      {
+        "name": "KAB. INDRAGIRI HILIR",
+        "value": "28dd2c7955ce926456240b2ff0100bde"
+      },
+      {
+        "name": "KAB. INDRAGIRI HULU",
+        "value": "35f4a8d465e6e1edc05f3d8ab658c551"
+      },
+      {
+        "name": "KAB. KAMPAR",
+        "value": "d1fe173d08e959397adf34b1d77e88d7"
+      },
+      {
+        "name": "KAB. KEPULAUAN MERANTI",
+        "value": "f033ab37c30201f73f142449d037028d"
+      },
+      {
+        "name": "KAB. KUANTAN SINGINGI",
+        "value": "43ec517d68b6edd3015b3edc9a11367b"
+      },
+      {
+        "name": "KAB. PELALAWAN",
+        "value": "9778d5d219c5080b9a6a17bef029331c"
+      },
+      {
+        "name": "KAB. ROKAN HILIR",
+        "value": "fe9fc289c3ff0af142b6d3bead98a923"
+      },
+      {
+        "name": "KAB. ROKAN HULU",
+        "value": "68d30a9594728bc39aa24be94b319d21"
+      },
+      {
+        "name": "KAB. SIAK",
+        "value": "3ef815416f775098fe977004015c6193"
+      },
+      {
+        "name": "KOTA DUMAI",
+        "value": "93db85ed909c13838ff95ccfa94cebd9"
+      },
+      {
+        "name": "KOTA PEKANBARU",
+        "value": "c7e1249ffc03eb9ded908c236bd1996d"
+      }
+    ]
+  },
+  {
+    "provinsi": "KEPULAUAN RIAU",
+    "provValue": "e4da3b7fbbce2345d7772b0674a318d5",
+    "kotaKab": [
+      {
+        "name": "KAB. BINTAN",
+        "value": "2a38a4a9316c49e5a833517c45d31070"
+      },
+      {
+        "name": "KAB. KARIMUN",
+        "value": "7647966b7343c29048673252e490f736"
+      },
+      {
+        "name": "KAB. KEPULAUAN ANAMBAS",
+        "value": "8613985ec49eb8f757ae6439e879bb2a"
+      },
+      {
+        "name": "KAB. LINGGA",
+        "value": "54229abfcfa5649e7003b83dd4755294"
+      },
+      {
+        "name": "KAB. NATUNA",
+        "value": "92cc227532d17e56e07902b254dfad10"
+      },
+      {
+        "name": "KOTA BATAM",
+        "value": "98dce83da57b0395e163467c9dae521b"
+      },
+      {
+        "name": "KOTA TANJUNG PINANG",
+        "value": "f4b9ec30ad9f68f89b29639786cb62ef"
+      },
+      {
+        "name": "PULAU TAMBELAN KAB. BINTAN",
+        "value": "f3f27a324736617f20abbf2ffd806f6d"
+      },
+      {
+        "name": "PEKAJANG KAB. LINGGA",
+        "value": "38913e1d6a7b94cb0f55994f679f5956"
+      },
+      {
+        "name": "PULAU SERASAN KAB. NATUNA",
+        "value": "ebd9629fc3ae5e9f6611e2ee05a31cef"
+      },
+      {
+        "name": "PULAU MIDAI KAB. NATUNA",
+        "value": "63538fe6ef330c13a05a3ed7e599d5f7"
+      },
+      {
+        "name": "PULAU LAUT KAB. NATUNA",
+        "value": "cf67355a3333e6e143439161adc2d82e"
+      }
+    ]
+  },
+  {
+    "provinsi": "JAMBI",
+    "provValue": "1679091c5a880faf6fb5e6087eb1b2dc",
+    "kotaKab": [
+      {
+        "name": "KAB. BATANGHARI",
+        "value": "812b4ba287f5ee0bc9d43bbf5bbe87fb"
+      },
+      {
+        "name": "KAB. BUNGO",
+        "value": "26657d5ff9020d2abefe558796b99584"
+      },
+      {
+        "name": "KAB. KERINCI",
+        "value": "e2ef524fbf3d9fe611d5a8e90fefdc9c"
+      },
+      {
+        "name": "KAB. MERANGIN",
+        "value": "ed3d2c21991e3bef5e069713af9fa6ca"
+      },
+      {
+        "name": "KAB. MUARO JAMBI",
+        "value": "ac627ab1ccbdb62ec96e702f07f6425b"
+      },
+      {
+        "name": "KAB. SAROLANGUN",
+        "value": "f899139df5e1059396431415e770c6dd"
+      },
+      {
+        "name": "KAB. TANJUNG JABUNG BARAT",
+        "value": "38b3eff8baf56627478ec76a704e9b52"
+      },
+      {
+        "name": "KAB. TANJUNG JABUNG TIMUR",
+        "value": "ec8956637a99787bd197eacd77acce5e"
+      },
+      {
+        "name": "KAB. TEBO",
+        "value": "6974ce5ac660610b44d9b9fed0ff9548"
+      },
+      {
+        "name": "KOTA JAMBI",
+        "value": "c9e1074f5b3f9fc8ea15d152add07294"
+      },
+      {
+        "name": "KOTA SUNGAI PENUH",
+        "value": "65b9eea6e1cc6bb9f0cd2a47751a186f"
+      }
+    ]
+  },
+  {
+    "provinsi": "BENGKULU",
+    "provValue": "8f14e45fceea167a5a36dedd4bea2543",
+    "kotaKab": [
+      {
+        "name": "KAB. BENGKULU SELATAN",
+        "value": "f0935e4cd5920aa6c7c996a5ee53a70f"
+      },
+      {
+        "name": "KAB. BENGKULU TENGAH",
+        "value": "a97da629b098b75c294dffdc3e463904"
+      },
+      {
+        "name": "KAB. BENGKULU UTARA",
+        "value": "a3c65c2974270fd093ee8a9bf8ae7d0b"
+      },
+      {
+        "name": "KAB. KAUR",
+        "value": "2723d092b63885e0d7c260cc007e8b9d"
+      },
+      {
+        "name": "KAB. KEPAHIANG",
+        "value": "5f93f983524def3dca464469d2cf9f3e"
+      },
+      {
+        "name": "KAB. LEBONG",
+        "value": "698d51a19d8a121ce581499d7b701668"
+      },
+      {
+        "name": "KAB. MUKOMUKO",
+        "value": "7f6ffaa6bb0b408017b62254211691b5"
+      },
+      {
+        "name": "KAB. REJANG LEBONG",
+        "value": "73278a4a86960eeb576a8fd4c9ec6997"
+      },
+      {
+        "name": "KAB. SELUMA",
+        "value": "5fd0b37cd7dbbb00f97ba6ce92bf5add"
+      },
+      {
+        "name": "KOTA BENGKULU",
+        "value": "2b44928ae11fb9384c4cf38708677c48"
+      }
+    ]
+  },
+  {
+    "provinsi": "SUMATERA SELATAN",
+    "provValue": "c9f0f895fb98ab9159f51fd0297e236d",
+    "kotaKab": [
+      {
+        "name": "KAB. BANYUASIN",
+        "value": "c45147dee729311ef5b5c3003946c48f"
+      },
+      {
+        "name": "KAB. EMPAT LAWANG",
+        "value": "eb160de1de89d9058fcb0b968dbbbd68"
+      },
+      {
+        "name": "KAB. LAHAT",
+        "value": "5ef059938ba799aaa845e1c2e8a762bd"
+      },
+      {
+        "name": "KAB. MUARA ENIM",
+        "value": "07e1cd7dca89a1678042477183b7ac3f"
+      },
+      {
+        "name": "KAB. MUSI BANYUASIN",
+        "value": "da4fb5c6e93e74d3df8527599fa62642"
+      },
+      {
+        "name": "KAB. MUSI RAWAS",
+        "value": "4c56ff4ce4aaf9573aa5dff913df997a"
+      },
+      {
+        "name": "KAB. MUSI RAWAS UTARA",
+        "value": "a0a080f42e6f13b3a2df133f073095dd"
+      },
+      {
+        "name": "KAB. OGAN ILIR",
+        "value": "202cb962ac59075b964b07152d234b70"
+      },
+      {
+        "name": "KAB. OGAN KOMERING ILIR",
+        "value": "c8ffe9a587b126f152ed3d89a146b445"
+      },
+      {
+        "name": "KAB. OGAN KOMERING ULU",
+        "value": "3def184ad8f4755ff269862ea77393dd"
+      },
+      {
+        "name": "KAB. OGAN KOMERING ULU SELATAN",
+        "value": "069059b7ef840f0c74a814ec9237b6ec"
+      },
+      {
+        "name": "KAB. OGAN KOMERING ULU TIMUR",
+        "value": "ec5decca5ed3d6b8079e2e7e7bacc9f2"
+      },
+      {
+        "name": "KAB. PENUKAL ABAB LEMATANG ILIR",
+        "value": "76dc611d6ebaafc66cc0879c71b5db5c"
+      },
+      {
+        "name": "KOTA LUBUKLINGGAU",
+        "value": "d1f491a404d6854880943e5c3cd9ca25"
+      },
+      {
+        "name": "KOTA PAGAR ALAM",
+        "value": "9b8619251a19057cff70779273e95aa6"
+      },
+      {
+        "name": "KOTA PALEMBANG",
+        "value": "1afa34a7f984eeabdbb0a7d494132ee5"
+      },
+      {
+        "name": "KOTA PRABUMULIH",
+        "value": "65ded5353c5ee48d0b7d48c591b8f430"
+      }
+    ]
+  },
+  {
+    "provinsi": "KEPULAUAN BANGKA BELITUNG",
+    "provValue": "45c48cce2e2d7fbdea1afc51c7c6ad26",
+    "kotaKab": [
+      {
+        "name": "KAB. BANGKA",
+        "value": "9fc3d7152ba9336a670e36d0ed79bc43"
+      },
+      {
+        "name": "KAB. BANGKA BARAT",
+        "value": "02522a2b2726fb0a03bb19f2d8d9524d"
+      },
+      {
+        "name": "KAB. BANGKA SELATAN",
+        "value": "7f1de29e6da19d22b51c68001e7e0e54"
+      },
+      {
+        "name": "KAB. BANGKA TENGAH",
+        "value": "42a0e188f5033bc65bf8d78622277c4e"
+      },
+      {
+        "name": "KAB. BELITUNG",
+        "value": "3988c7f88ebcb58c6ce932b957b6f332"
+      },
+      {
+        "name": "KAB. BELITUNG TIMUR",
+        "value": "013d407166ec4fa56eb1e1f8cbe183b9"
+      },
+      {
+        "name": "KOTA PANGKAL PINANG",
+        "value": "e00da03b685a0dd18fb6a08af0923de0"
+      }
+    ]
+  },
+  {
+    "provinsi": "LAMPUNG",
+    "provValue": "d3d9446802a44259755d38e6d163e820",
+    "kotaKab": [
+      {
+        "name": "KAB. LAMPUNG TENGAH",
+        "value": "1385974ed5904a438616ff7bdb3f7439"
+      },
+      {
+        "name": "KAB. LAMPUNG UTARA",
+        "value": "0f28b5d49b3020afeecd95b4009adf4c"
+      },
+      {
+        "name": "KAB. LAMPUNG SELATAN",
+        "value": "a8baa56554f96369ab93e4f3bb068c22"
+      },
+      {
+        "name": "KAB. LAMPUNG BARAT",
+        "value": "903ce9225fca3e988c2af215d4e544d3"
+      },
+      {
+        "name": "KAB. LAMPUNG TIMUR",
+        "value": "0a09c8844ba8f0936c20bd791130d6b6"
+      },
+      {
+        "name": "KAB. MESUJI",
+        "value": "2b24d495052a8ce66358eb576b8912c8"
+      },
+      {
+        "name": "KAB. PESAWARAN",
+        "value": "a5e00132373a7031000fd987a3c9f87b"
+      },
+      {
+        "name": "KAB. PESISIR BARAT",
+        "value": "8d5e957f297893487bd98fa830fa6413"
+      },
+      {
+        "name": "KAB. PRINGSEWU",
+        "value": "47d1e990583c9c67424d369f3414728e"
+      },
+      {
+        "name": "KAB. TULANG BAWANG",
+        "value": "f2217062e9a397a1dca429e7d70bc6ca"
+      },
+      {
+        "name": "KAB. TULANG BAWANG BARAT",
+        "value": "7ef605fc8dba5425d6965fbd4c8fbe1f"
+      },
+      {
+        "name": "KAB. TANGGAMUS",
+        "value": "a8f15eda80c50adb0e71943adc8015cf"
+      },
+      {
+        "name": "KAB. WAY KANAN",
+        "value": "37a749d808e46495a8da1e5352d03cae"
+      },
+      {
+        "name": "KOTA BANDAR LAMPUNG",
+        "value": "b3e3e393c77e35a4a3f3cbd1e429b5dc"
+      },
+      {
+        "name": "KOTA METRO",
+        "value": "1d7f7abc18fcb43975065399b0d1e48e"
+      }
+    ]
+  },
+  {
+    "provinsi": "BANTEN",
+    "provValue": "6512bd43d9caa6e02c990b0a82652dca",
+    "kotaKab": [
+      {
+        "name": "KAB. LEBAK",
+        "value": "2a79ea27c279e471f4d180b08d62b00a"
+      },
+      {
+        "name": "KAB. PANDEGLANG",
+        "value": "1c9ac0159c94d8d0cbedc973445af2da"
+      },
+      {
+        "name": "KAB. SERANG",
+        "value": "6c4b761a28b734fe93831e3fb400ce87"
+      },
+      {
+        "name": "KAB. TANGERANG",
+        "value": "06409663226af2f3114485aa4e0a23b4"
+      },
+      {
+        "name": "KOTA CILEGON",
+        "value": "140f6969d5213fd0ece03148e62e461e"
+      },
+      {
+        "name": "KOTA SERANG",
+        "value": "b73ce398c39f506af761d2277d853a92"
+      },
+      {
+        "name": "KOTA TANGERANG",
+        "value": "bd4c9ab730f5513206b999ec0d90d1fb"
+      },
+      {
+        "name": "KOTA TANGERANG SELATAN",
+        "value": "82aa4b0af34c2313a562076992e50aa3"
+      }
+    ]
+  },
+  {
+    "provinsi": "JAWA BARAT",
+    "provValue": "c20ad4d76fe97759aa27a0c99bff6710",
+    "kotaKab": [
+      {
+        "name": "KAB. BANDUNG",
+        "value": "0777d5c17d4066b82ab86dff8a46af6f"
+      },
+      {
+        "name": "KAB. BANDUNG BARAT",
+        "value": "fa7cdfad1a5aaf8370ebeda47a1ff1c3"
+      },
+      {
+        "name": "KAB. BEKASI",
+        "value": "9766527f2b5d3e95d4a733fcfb77bd7e"
+      },
+      {
+        "name": "KAB. BOGOR",
+        "value": "7e7757b1e12abcb736ab9a754ffb617a"
+      },
+      {
+        "name": "KAB. CIAMIS",
+        "value": "5878a7ab84fb43402106c575658472fa"
+      },
+      {
+        "name": "KAB. CIANJUR",
+        "value": "006f52e9102a8d3be2fe5614f42ba989"
+      },
+      {
+        "name": "KAB. CIREBON",
+        "value": "3636638817772e42b59d74cff571fbb3"
+      },
+      {
+        "name": "KAB. GARUT",
+        "value": "149e9677a5989fd342ae44213df68868"
+      },
+      {
+        "name": "KAB. INDRAMAYU",
+        "value": "a4a042cf4fd6bfb47701cbc8a1653ada"
+      },
+      {
+        "name": "KAB. KARAWANG",
+        "value": "1ff8a7b5dc7a7d1f0ed65aaa29c04b1e"
+      },
+      {
+        "name": "KAB. KUNINGAN",
+        "value": "f7e6c85504ce6e82442c770f7c8606f0"
+      },
+      {
+        "name": "KAB. MAJALENGKA",
+        "value": "bf8229696f7a3bb4700cfddef19fa23f"
+      },
+      {
+        "name": "KAB. PANGANDARAN",
+        "value": "82161242827b703e6acf9c726942a1e4"
+      },
+      {
+        "name": "KAB. PURWAKARTA",
+        "value": "38af86134b65d0f10fe33d30dd76442e"
+      },
+      {
+        "name": "KAB. SUBANG",
+        "value": "96da2f590cd7246bbde0051047b0d6f7"
+      },
+      {
+        "name": "KAB. SUKABUMI",
+        "value": "8f85517967795eeef66c225f7883bdcb"
+      },
+      {
+        "name": "KAB. SUMEDANG",
+        "value": "8f53295a73878494e9bc8dd6c3c7104f"
+      },
+      {
+        "name": "KAB. TASIKMALAYA",
+        "value": "045117b0e0a11a242b9765e79cbf113f"
+      },
+      {
+        "name": "KOTA BANDUNG",
+        "value": "fc221309746013ac554571fbd180e1c8"
+      },
+      {
+        "name": "KOTA BANJAR",
+        "value": "4c5bde74a8f110656874902f07378009"
+      },
+      {
+        "name": "KOTA BEKASI",
+        "value": "cedebb6e872f539bef8c3f919874e9d7"
+      },
+      {
+        "name": "KOTA BOGOR",
+        "value": "6cdd60ea0045eb7a6ec44c54d29ed402"
+      },
+      {
+        "name": "KOTA CIMAHI",
+        "value": "eecca5b6365d9607ee5a9d336962c534"
+      },
+      {
+        "name": "KOTA CIREBON",
+        "value": "9872ed9fc22fc182d371c3e9ed316094"
+      },
+      {
+        "name": "KOTA DEPOK",
+        "value": "31fefc0e570cb3860f2a6d4b38c6490d"
+      },
+      {
+        "name": "KOTA SUKABUMI",
+        "value": "9dcb88e0137649590b755372b040afad"
+      },
+      {
+        "name": "KOTA TASIKMALAYA",
+        "value": "a2557a7b2e94197ff767970b67041697"
+      }
+    ]
+  },
+  {
+    "provinsi": "DKI JAKARTA",
+    "provValue": "c51ce410c124a10e0db5e4b97fc2af39",
+    "kotaKab": [
+      {
+        "name": "KOTA JAKARTA",
+        "value": "58a2fc6ed39fd083f55d4182bf88826d"
+      },
+      {
+        "name": "KAB. KEPULAUAN SERIBU",
+        "value": "cfecdb276f634854f3ef915e2e980c31"
+      }
+    ]
+  },
+  {
+    "provinsi": "JAWA TENGAH",
+    "provValue": "aab3238922bcc25a6f606eb525ffdc56",
+    "kotaKab": [
+      {
+        "name": "KAB. BANJARNEGARA",
+        "value": "084b6fbb10729ed4da8c3d3f5a3ae7c9"
+      },
+      {
+        "name": "KAB. BANYUMAS",
+        "value": "85d8ce590ad8981ca2c8286f79f59954"
+      },
+      {
+        "name": "KAB. BATANG",
+        "value": "0e65972dce68dad4d52d063967f0a705"
+      },
+      {
+        "name": "KAB. BLORA",
+        "value": "84d9ee44e457ddef7f2c4f25dc8fa865"
+      },
+      {
+        "name": "KAB. BOYOLALI",
+        "value": "3644a684f98ea8fe223c713b77189a77"
+      },
+      {
+        "name": "KAB. BREBES",
+        "value": "757b505cfd34c64c85ca5b5690ee5293"
+      },
+      {
+        "name": "KAB. CILACAP",
+        "value": "854d6fae5ee42911677c739ee1734486"
+      },
+      {
+        "name": "KAB. DEMAK",
+        "value": "e2c0be24560d78c5e599c2a9c9d0bbd2"
+      },
+      {
+        "name": "KAB. GROBOGAN",
+        "value": "274ad4786c3abca69fa097b85867d9a4"
+      },
+      {
+        "name": "KAB. JEPARA",
+        "value": "eae27d77ca20db309e056e3d2dcd7d69"
+      },
+      {
+        "name": "KAB. KARANGANYAR",
+        "value": "7eabe3a1649ffa2b3ff8c02ebfd5659f"
+      },
+      {
+        "name": "KAB. KEBUMEN",
+        "value": "69adc1e107f7f7d035d7baf04342e1ca"
+      },
+      {
+        "name": "KAB. KENDAL",
+        "value": "091d584fced301b442654dd8c23b3fc9"
+      },
+      {
+        "name": "KAB. KLATEN",
+        "value": "b1d10e7bafa4421218a51b1e1f1b0ba2"
+      },
+      {
+        "name": "KAB. KUDUS",
+        "value": "6f3ef77ac0e3619e98159e9b6febf557"
+      },
+      {
+        "name": "KAB. MAGELANG",
+        "value": "eb163727917cbba1eea208541a643e74"
+      },
+      {
+        "name": "KAB. PATI",
+        "value": "1534b76d325a8f591b52d302e7181331"
+      },
+      {
+        "name": "KAB. PEKALONGAN",
+        "value": "979d472a84804b9f647bc185a877a8b5"
+      },
+      {
+        "name": "KAB. PEMALANG",
+        "value": "ca46c1b9512a7a8315fa3c5a946e8265"
+      },
+      {
+        "name": "KAB. PURBALINGGA",
+        "value": "3b8a614226a953a8cd9526fca6fe9ba5"
+      },
+      {
+        "name": "KAB. PURWOREJO",
+        "value": "45fbc6d3e05ebd93369ce542e8f2322d"
+      },
+      {
+        "name": "KAB. REMBANG",
+        "value": "63dc7ed1010d3c3b8269faf0ba7491d4"
+      },
+      {
+        "name": "KAB. SEMARANG",
+        "value": "e96ed478dab8595a7dbda4cbcbee168f"
+      },
+      {
+        "name": "KAB. SRAGEN",
+        "value": "c0e190d8267e36708f955d7ab048990d"
+      },
+      {
+        "name": "KAB. SUKOHARJO",
+        "value": "ec8ce6abb3e952a85b8551ba726a1227"
+      },
+      {
+        "name": "KAB. TEGAL",
+        "value": "060ad92489947d410d897474079c1477"
+      },
+      {
+        "name": "KAB. TEMANGGUNG",
+        "value": "bcbe3365e6ac95ea2c0343a2395834dd"
+      },
+      {
+        "name": "KAB. WONOGIRI",
+        "value": "115f89503138416a242f40fb7d7f338e"
+      },
+      {
+        "name": "KAB. WONOSOBO",
+        "value": "13fe9d84310e77f13a6d184dbf1232f3"
+      },
+      {
+        "name": "KOTA MAGELANG",
+        "value": "d1c38a09acc34845c6be3a127a5aacaf"
+      },
+      {
+        "name": "KOTA PEKALONGAN",
+        "value": "9cfdf10e8fc047a44b08ed031e1f0ed1"
+      },
+      {
+        "name": "KOTA SALATIGA",
+        "value": "705f2172834666788607efbfca35afb3"
+      },
+      {
+        "name": "KOTA SEMARANG",
+        "value": "74db120f0a8e5646ef5a30154e9f6deb"
+      },
+      {
+        "name": "KOTA SURAKARTA",
+        "value": "57aeee35c98205091e18d1140e9f38cf"
+      },
+      {
+        "name": "KOTA TEGAL",
+        "value": "6da9003b743b65f4c0ccd295cc484e57"
+      }
+    ]
+  },
+  {
+    "provinsi": "D.I. YOGYAKARTA",
+    "provValue": "9bf31c7ff062936a96d3c8bd1f8f2ff3",
+    "kotaKab": [
+      {
+        "name": "KAB. BANTUL",
+        "value": "9b04d152845ec0a378394003c96da594"
+      },
+      {
+        "name": "KAB. GUNUNGKIDUL",
+        "value": "be83ab3ecd0db773eb2dc1b0a17836a1"
+      },
+      {
+        "name": "KAB. KULON PROGO",
+        "value": "e165421110ba03099a1c0393373c5b43"
+      },
+      {
+        "name": "KAB. SLEMAN",
+        "value": "289dff07669d7a23de0ef88d2f7129e7"
+      },
+      {
+        "name": "KOTA YOGYAKARTA",
+        "value": "577ef1154f3240ad5b9b413aa7346a1e"
+      }
+    ]
+  },
+  {
+    "provinsi": "JAWA TIMUR",
+    "provValue": "c74d97b01eae257e44aa9d5bade97baf",
+    "kotaKab": [
+      {
+        "name": "KAB. BANGKALAN",
+        "value": "01161aaa0b6d1345dd8fe4e481144d84"
+      },
+      {
+        "name": "KAB. BANYUWANGI",
+        "value": "539fd53b59e3bb12d203f45a912eeaf2"
+      },
+      {
+        "name": "KAB. BLITAR",
+        "value": "ac1dd209cbcc5e5d1c6e28598e8cbbe8"
+      },
+      {
+        "name": "KAB. BOJONEGORO",
+        "value": "555d6702c950ecb729a966504af0a635"
+      },
+      {
+        "name": "KAB. BONDOWOSO",
+        "value": "335f5352088d7d9bf74191e006d8e24c"
+      },
+      {
+        "name": "KAB. GRESIK",
+        "value": "f340f1b1f65b6df5b5e3f94d95b11daf"
+      },
+      {
+        "name": "KAB. JEMBER",
+        "value": "e4a6222cdb5b34375400904f03d8e6a5"
+      },
+      {
+        "name": "KAB. JOMBANG",
+        "value": "cb70ab375662576bd1ac5aaf16b3fca4"
+      },
+      {
+        "name": "KAB. KEDIRI",
+        "value": "9188905e74c28e489b44e954ec0b9bca"
+      },
+      {
+        "name": "KAB. LAMONGAN",
+        "value": "0266e33d3f546cb5436a10798e657d97"
+      },
+      {
+        "name": "KAB. LUMAJANG",
+        "value": "38db3aed920cf82ab059bfccbd02be6a"
+      },
+      {
+        "name": "KAB. MADIUN",
+        "value": "3cec07e9ba5f5bb252d13f5f431e4bbb"
+      },
+      {
+        "name": "KAB. MAGETAN",
+        "value": "621bf66ddb7c962aa0d22ac97d69b793"
+      },
+      {
+        "name": "KAB. MALANG",
+        "value": "077e29b11be80ab57e1a2ecabb7da330"
+      },
+      {
+        "name": "KAB. MOJOKERTO",
+        "value": "6c9882bbac1c7093bd25041881277658"
+      },
+      {
+        "name": "KAB. NGANJUK",
+        "value": "19f3cd308f1455b3fa09a282e0d496f4"
+      },
+      {
+        "name": "KAB. NGAWI",
+        "value": "03c6b06952c750899bb03d998e631860"
+      },
+      {
+        "name": "KAB. PACITAN",
+        "value": "c24cd76e1ce41366a4bbe8a49b02a028"
+      },
+      {
+        "name": "KAB. PAMEKASAN",
+        "value": "c52f1bd66cc19d05628bd8bf27af3ad6"
+      },
+      {
+        "name": "KAB. PASURUAN",
+        "value": "fe131d7f5a6b38b23cc967316c13dae2"
+      },
+      {
+        "name": "KAB. PONOROGO",
+        "value": "f718499c1c8cef6730f9fd03c8125cab"
+      },
+      {
+        "name": "KAB. PROBOLINGGO",
+        "value": "d96409bf894217686ba124d7356686c9"
+      },
+      {
+        "name": "KAB. SAMPANG",
+        "value": "502e4a16930e414107ee22b6198c578f"
+      },
+      {
+        "name": "KAB. SIDOARJO",
+        "value": "cfa0860e83a4c3a763a7e62d825349f7"
+      },
+      {
+        "name": "KAB. SITUBONDO",
+        "value": "a4f23670e1833f3fdb077ca70bbd5d66"
+      },
+      {
+        "name": "KAB. SUMENEP",
+        "value": "b1a59b315fc9a3002ce38bbe070ec3f5"
+      },
+      {
+        "name": "KAB. TRENGGALEK",
+        "value": "36660e59856b4de58a219bcf4e27eba3"
+      },
+      {
+        "name": "KAB. TUBAN",
+        "value": "8c19f571e251e61cb8dd3612f26d5ecf"
+      },
+      {
+        "name": "KAB. TULUNGAGUNG",
+        "value": "d6baf65e0b240ce177cf70da146c8dc8"
+      },
+      {
+        "name": "KOTA BATU",
+        "value": "e56954b4f6347e897f954495eab16a88"
+      },
+      {
+        "name": "KOTA BLITAR",
+        "value": "f7664060cc52bc6f3d620bcedc94a4b6"
+      },
+      {
+        "name": "KOTA KEDIRI",
+        "value": "eda80a3d5b344bc40f3bc04f65b7a357"
+      },
+      {
+        "name": "KOTA MADIUN",
+        "value": "8f121ce07d74717e0b1f21d122e04521"
+      },
+      {
+        "name": "KOTA MALANG",
+        "value": "06138bc5af6023646ede0e1f7c1eac75"
+      },
+      {
+        "name": "KOTA MOJOKERTO",
+        "value": "39059724f73a9969845dfe4146c5660e"
+      },
+      {
+        "name": "KOTA PASURUAN",
+        "value": "7f100b7b36092fb9b06dfb4fac360931"
+      },
+      {
+        "name": "KOTA PROBOLINGGO",
+        "value": "7a614fd06c325499f1680b9896beedeb"
+      },
+      {
+        "name": "KOTA SURABAYA",
+        "value": "4734ba6f3de83d861c3176a6273cac6d"
+      }
+    ]
+  },
+  {
+    "provinsi": "BALI",
+    "provValue": "70efdf2ec9b086079795c442636b55fb",
+    "kotaKab": [
+      {
+        "name": "KAB. BADUNG",
+        "value": "d947bf06a885db0d477d707121934ff8"
+      },
+      {
+        "name": "KAB. BANGLI",
+        "value": "63923f49e5241343aa7acb6a06a751e7"
+      },
+      {
+        "name": "KAB. BULELENG",
+        "value": "db8e1af0cb3aca1ae2d0018624204529"
+      },
+      {
+        "name": "KAB. GIANYAR",
+        "value": "20f07591c6fcb220ffe637cda29bb3f6"
+      },
+      {
+        "name": "KAB. JEMBRANA",
+        "value": "07cdfd23373b17c6b337251c22b7ea57"
+      },
+      {
+        "name": "KAB. KARANGASEM",
+        "value": "d395771085aab05244a4fb8fd91bf4ee"
+      },
+      {
+        "name": "KAB. KLUNGKUNG",
+        "value": "92c8c96e4c37100777c7190b76d28233"
+      },
+      {
+        "name": "KAB. TABANAN",
+        "value": "e3796ae838835da0b6f6ea37bcf8bcb7"
+      },
+      {
+        "name": "KOTA DENPASAR",
+        "value": "6a9aeddfc689c1d0e3b9ccc3ab651bc5"
+      }
+    ]
+  },
+  {
+    "provinsi": "NUSA TENGGARA BARAT",
+    "provValue": "6f4922f45568161a8cdf4ad2299f6d23",
+    "kotaKab": [
+      {
+        "name": "KAB. BIMA",
+        "value": "0f49c89d1e7298bb9930789c8ed59d48"
+      },
+      {
+        "name": "KAB. DOMPU",
+        "value": "46ba9f2a6976570b0353203ec4474217"
+      },
+      {
+        "name": "KAB. LOMBOK BARAT",
+        "value": "0e01938fc48a2cfb5f2217fbfb00722d"
+      },
+      {
+        "name": "KAB. LOMBOK TENGAH",
+        "value": "16a5cdae362b8d27a1d8f8c7b78b4330"
+      },
+      {
+        "name": "KAB. LOMBOK TIMUR",
+        "value": "918317b57931b6b7a7d29490fe5ec9f9"
+      },
+      {
+        "name": "KAB. LOMBOK UTARA",
+        "value": "48aedb8880cab8c45637abc7493ecddd"
+      },
+      {
+        "name": "KAB. SUMBAWA",
+        "value": "839ab46820b524afda05122893c2fe8e"
+      },
+      {
+        "name": "KAB. SUMBAWA BARAT",
+        "value": "f90f2aca5c640289d0a29417bcb63a37"
+      },
+      {
+        "name": "KOTA BIMA",
+        "value": "9c838d2e45b2ad1094d42f4ef36764f6"
+      },
+      {
+        "name": "KOTA MATARAM",
+        "value": "1700002963a49da13542e0726b7bb758"
+      }
+    ]
+  },
+  {
+    "provinsi": "NUSA TENGGARA TIMUR",
+    "provValue": "1f0e3dad99908345f7439f8ffabdffc4",
+    "kotaKab": [
+      {
+        "name": "KAB. ALOR",
+        "value": "53c3bce66e43be4f209556518c2fcb54"
+      },
+      {
+        "name": "KAB. BELU",
+        "value": "6883966fd8f918a4aa29be29d2c386fb"
+      },
+      {
+        "name": "KAB. ENDE",
+        "value": "49182f81e6a13cf5eaa496d51fea6406"
+      },
+      {
+        "name": "KAB. FLORES TIMUR",
+        "value": "d296c101daa88a51f6ca8cfc1ac79b50"
+      },
+      {
+        "name": "KAB. KUPANG",
+        "value": "9fd81843ad7f202f26c1a174c7357585"
+      },
+      {
+        "name": "KAB. LEMBATA",
+        "value": "26e359e83860db1d11b6acca57d8ea88"
+      },
+      {
+        "name": "KAB. MALAKA",
+        "value": "ef0d3930a7b6c95bd2b32ed45989c61f"
+      },
+      {
+        "name": "KAB. MANGGARAI",
+        "value": "94f6d7e04a4d452035300f18b984988c"
+      },
+      {
+        "name": "KAB. MANGGARAI BARAT",
+        "value": "34ed066df378efacc9b924ec161e7639"
+      },
+      {
+        "name": "KAB. MANGGARAI TIMUR",
+        "value": "577bcc914f9e55d5e4e4f82f9f00e7d4"
+      },
+      {
+        "name": "KAB. NGADA",
+        "value": "11b9842e0a271ff252c1903e7132cd68"
+      },
+      {
+        "name": "KAB. NAGEKEO",
+        "value": "37bc2f75bf1bcfe8450a1a41c200364c"
+      },
+      {
+        "name": "KAB. ROTE NDAO",
+        "value": "496e05e1aea0a9c4655800e8a7b9ea28"
+      },
+      {
+        "name": "KAB. SABU RAIJUA",
+        "value": "b2eb7349035754953b57a32e2841bda5"
+      },
+      {
+        "name": "KAB. SIKKA",
+        "value": "8e98d81f8217304975ccb23337bb5761"
+      },
+      {
+        "name": "KAB. SUMBA BARAT",
+        "value": "a8c88a0055f636e4a163a5e3d16adab7"
+      },
+      {
+        "name": "KAB. SUMBA BARAT DAYA",
+        "value": "eddea82ad2755b24c4e168c5fc2ebd40"
+      },
+      {
+        "name": "KAB. SUMBA TENGAH",
+        "value": "06eb61b839a0cefee4967c67ccb099dc"
+      },
+      {
+        "name": "KAB. SUMBA TIMUR",
+        "value": "9dfcd5e558dfa04aaf37f137a1d9d3e5"
+      },
+      {
+        "name": "KAB. TIMOR TENGAH SELATAN",
+        "value": "950a4152c2b4aa3ad78bdd6b366cc179"
+      },
+      {
+        "name": "KAB. TIMOR TENGAH UTARA",
+        "value": "158f3069a435b314a80bdcb024f8e422"
+      },
+      {
+        "name": "KOTA KUPANG",
+        "value": "758874998f5bd0c393da094e1967a72b"
+      }
+    ]
+  },
+  {
+    "provinsi": "KALIMANTAN BARAT",
+    "provValue": "98f13708210194c475687be6106a3b84",
+    "kotaKab": [
+      {
+        "name": "KAB. BENGKAYANG",
+        "value": "ad13a2a07ca4b7642959dc0c4c740ab6"
+      },
+      {
+        "name": "KAB. KAPUAS HULU",
+        "value": "3fe94a002317b5f9259f82690aeea4cd"
+      },
+      {
+        "name": "KAB. KAYONG UTARA",
+        "value": "5b8add2a5d98b1a652ea7fd72d942dac"
+      },
+      {
+        "name": "KAB. KETAPANG",
+        "value": "432aca3a1e345e339f35a30c8f65edce"
+      },
+      {
+        "name": "KAB. KUBU RAYA",
+        "value": "8d3bba7425e7c98c50f52ca1b52d3735"
+      },
+      {
+        "name": "KAB. LANDAK",
+        "value": "320722549d1751cf3f247855f937b982"
+      },
+      {
+        "name": "KAB. MELAWI",
+        "value": "caf1a3dfb505ffed0d024130f58c5cfa"
+      },
+      {
+        "name": "KAB. MEMPAWAH",
+        "value": "5737c6ec2e0716f3d8a7a5c4e0de0d9a"
+      },
+      {
+        "name": "KAB. SAMBAS",
+        "value": "bc6dc48b743dc5d013b1abaebd2faed2"
+      },
+      {
+        "name": "KAB. SANGGAU",
+        "value": "f2fc990265c712c49d51a18a32b39f0c"
+      },
+      {
+        "name": "KAB. SEKADAU",
+        "value": "89f0fd5c927d466d6ec9a21b9ac34ffa"
+      },
+      {
+        "name": "KAB. SINTANG",
+        "value": "a666587afda6e89aec274a3657558a27"
+      },
+      {
+        "name": "KOTA PONTIANAK",
+        "value": "b83aac23b9528732c23cc7352950e880"
+      },
+      {
+        "name": "KOTA SINGKAWANG",
+        "value": "cd00692c3bfe59267d5ecfac5310286c"
+      }
+    ]
+  },
+  {
+    "provinsi": "KALIMANTAN SELATAN",
+    "provValue": "3c59dc048e8850243be8079a5c74d079",
+    "kotaKab": [
+      {
+        "name": "KAB. BALANGAN",
+        "value": "6faa8040da20ef399b63a72d0e4ab575"
+      },
+      {
+        "name": "KAB. BANJAR",
+        "value": "fe73f687e5bc5280214e0486b273a5f9"
+      },
+      {
+        "name": "KAB. BARITO KUALA",
+        "value": "6da37dd3139aa4d9aa55b8d237ec5d4a"
+      },
+      {
+        "name": "KAB. HULU SUNGAI SELATAN",
+        "value": "c042f4db68f23406c6cecf84a7ebb0fe"
+      },
+      {
+        "name": "KAB. HULU SUNGAI TENGAH",
+        "value": "310dcbbf4cce62f762a2aaa148d556bd"
+      },
+      {
+        "name": "KAB. HULU SUNGAI UTARA",
+        "value": "2f2b265625d76a6704b08093c652fd79"
+      },
+      {
+        "name": "KAB. KOTABARU",
+        "value": "f9b902fc3289af4dd08de5d1de54f68f"
+      },
+      {
+        "name": "KAB. TABALONG",
+        "value": "6855456e2fe46a9d49d3d3af4f57443d"
+      },
+      {
+        "name": "KAB. TANAH BUMBU",
+        "value": "357a6fdf7642bf815a88822c447d9dc4"
+      },
+      {
+        "name": "KAB. TANAH LAUT",
+        "value": "819f46e52c25763a55cc642422644317"
+      },
+      {
+        "name": "KAB. TAPIN",
+        "value": "04025959b191f8f9de3f924f0940515f"
+      },
+      {
+        "name": "KOTA BANJARBARU",
+        "value": "40008b9a5380fcacce3976bf7c08af5b"
+      },
+      {
+        "name": "KOTA BANJARMASIN",
+        "value": "3dd48ab31d016ffcbf3314df2b3cb9ce"
+      }
+    ]
+  },
+  {
+    "provinsi": "KALIMANTAN TENGAH",
+    "provValue": "b6d767d2f8ed5d21a44b0e5886680cb9",
+    "kotaKab": [
+      {
+        "name": "KAB. BARITO SELATAN",
+        "value": "58238e9ae2dd305d79c2ebc8c1883422"
+      },
+      {
+        "name": "KAB. BARITO TIMUR",
+        "value": "3ad7c2ebb96fcba7cda0cf54a2e802f5"
+      },
+      {
+        "name": "KAB. BARITO UTARA",
+        "value": "b3967a0e938dc2a6340e258630febd5a"
+      },
+      {
+        "name": "KAB. GUNUNG MAS",
+        "value": "d81f9c1be2e08964bf9f24b15f0e4900"
+      },
+      {
+        "name": "KAB. KAPUAS",
+        "value": "13f9896df61279c928f19721878fac41"
+      },
+      {
+        "name": "KAB. KATINGAN",
+        "value": "c5ff2543b53f4cc0ad3819a36752467b"
+      },
+      {
+        "name": "KAB. KOTAWARINGIN BARAT",
+        "value": "01386bd6d8e091c2ab4c7c7de644d37b"
+      },
+      {
+        "name": "KAB. KOTAWARINGIN TIMUR",
+        "value": "0bb4aec1710521c12ee76289d9440817"
+      },
+      {
+        "name": "KAB. LAMANDAU",
+        "value": "9de6d14fff9806d4bcd1ef555be766cd"
+      },
+      {
+        "name": "KAB. MURUNG RAYA",
+        "value": "efe937780e95574250dabe07151bdc23"
+      },
+      {
+        "name": "KAB. PULANG PISAU",
+        "value": "371bce7dc83817b7893bcdeed13799b5"
+      },
+      {
+        "name": "KAB. SUKAMARA",
+        "value": "138bb0696595b338afbab333c555292a"
+      },
+      {
+        "name": "KAB. SERUYAN",
+        "value": "8dd48d6a2e2cad213179a3992c0be53c"
+      },
+      {
+        "name": "KOTA PALANGKARAYA",
+        "value": "82cec96096d4281b7c95cd7e74623496"
+      }
+    ]
+  },
+  {
+    "provinsi": "KALIMANTAN TIMUR",
+    "provValue": "37693cfc748049e45d87b8c7d8b9aacd",
+    "kotaKab": [
+      {
+        "name": "KAB. BERAU",
+        "value": "6c524f9d5d7027454a783c841250ba71"
+      },
+      {
+        "name": "KAB. KUTAI BARAT",
+        "value": "fb7b9ffa5462084c5f4e7e85a093e6d7"
+      },
+      {
+        "name": "KAB. KUTAI KARTANEGARA",
+        "value": "aa942ab2bfa6ebda4840e7360ce6e7ef"
+      },
+      {
+        "name": "KAB. KUTAI TIMUR",
+        "value": "c058f544c737782deacefa532d9add4c"
+      },
+      {
+        "name": "KAB. MAHAKAM ULU",
+        "value": "e7b24b112a44fdd9ee93bdf998c6ca0e"
+      },
+      {
+        "name": "KAB. PASER",
+        "value": "52720e003547c70561bf5e03b95aa99f"
+      },
+      {
+        "name": "KAB. PENAJAM PASER UTARA",
+        "value": "c3e878e27f52e2a57ace4d9a76fd9acf"
+      },
+      {
+        "name": "KOTA BALIKPAPAN",
+        "value": "00411460f7c92d2124a67ea0f4cb5f85"
+      },
+      {
+        "name": "KOTA BONTANG",
+        "value": "bac9162b47c56fc8a4d2a519803d51b3"
+      },
+      {
+        "name": "KOTA SAMARINDA",
+        "value": "9be40cee5b0eee1462c82c6964087ff9"
+      }
+    ]
+  },
+  {
+    "provinsi": "KALIMANTAN UTARA",
+    "provValue": "1ff1de774005f8da13f42943881c655f",
+    "kotaKab": [
+      {
+        "name": "KAB. BULUNGAN",
+        "value": "5ef698cd9fe650923ea331c15af3b160"
+      },
+      {
+        "name": "KAB. MALINAU",
+        "value": "05049e90fa4f5039a8cadc6acbb4b2cc"
+      },
+      {
+        "name": "KAB. NUNUKAN",
+        "value": "cf004fdc76fa1a4f25f62e0eb5261ca3"
+      },
+      {
+        "name": "KAB. TANA TIDUNG",
+        "value": "0c74b7f78409a4022a2c4c5a5ca3ee19"
+      },
+      {
+        "name": "KOTA TARAKAN",
+        "value": "d709f38ef758b5066ef31b18039b8ce5"
+      }
+    ]
+  },
+  {
+    "provinsi": "GORONTALO",
+    "provValue": "8e296a067a37563370ded05f5a3bf3ec",
+    "kotaKab": [
+      {
+        "name": "KAB. BOALEMO",
+        "value": "41f1f19176d383480afa65d325c06ed0"
+      },
+      {
+        "name": "KAB. BONE BOLANGO",
+        "value": "24b16fede9a67c9251d3e7c7161c83ac"
+      },
+      {
+        "name": "KAB. GORONTALO",
+        "value": "ffd52f3c7e12435a724a8f30fddadd9c"
+      },
+      {
+        "name": "KAB. GORONTALO UTARA",
+        "value": "ad972f10e0800b49d76fed33a21f6698"
+      },
+      {
+        "name": "KAB. PAHUWATO",
+        "value": "f61d6947467ccd3aa5af24db320235dd"
+      },
+      {
+        "name": "KOTA GORONTALO",
+        "value": "142949df56ea8ae0be8b5306971900a4"
+      }
+    ]
+  },
+  {
+    "provinsi": "SULAWESI SELATAN",
+    "provValue": "4e732ced3463d06de0ca9a15b6153677",
+    "kotaKab": [
+      {
+        "name": "KAB. BANTAENG",
+        "value": "d34ab169b70c9dcd35e62896010cd9ff"
+      },
+      {
+        "name": "KAB. BARRU",
+        "value": "8bf1211fd4b7b94528899de0a43b9fb3"
+      },
+      {
+        "name": "KAB. BONE",
+        "value": "a02ffd91ece5e7efeb46db8f10a74059"
+      },
+      {
+        "name": "KAB. BULUKUMBA",
+        "value": "bca82e41ee7b0833588399b1fcd177c7"
+      },
+      {
+        "name": "KAB. ENREKANG",
+        "value": "00ec53c4682d36f5c4359f4ae7bd7ba1"
+      },
+      {
+        "name": "KAB. GOWA",
+        "value": "4f6ffe13a5d75b2d6a3923922b3922e5"
+      },
+      {
+        "name": "KAB. JENEPONTO",
+        "value": "beed13602b9b0e6ecb5b568ff5058f07"
+      },
+      {
+        "name": "KAB. KEPULAUAN SELAYAR",
+        "value": "0584ce565c824b7b7f50282d9a19945b"
+      },
+      {
+        "name": "KAB. LUWU",
+        "value": "dc912a253d1e9ba40e2c597ed2376640"
+      },
+      {
+        "name": "KAB. LUWU TIMUR",
+        "value": "39461a19e9eddfb385ea76b26521ea48"
+      },
+      {
+        "name": "KAB. LUWU UTARA",
+        "value": "8efb100a295c0c690931222ff4467bb8"
+      },
+      {
+        "name": "KAB. MAROS",
+        "value": "d9fc5b73a8d78fad3d6dffe419384e70"
+      },
+      {
+        "name": "KAB. PANGKAJENE DAN KEPULAUAN",
+        "value": "c86a7ee3d8ef0b551ed58e354a836f2b"
+      },
+      {
+        "name": "KAB. PINRANG",
+        "value": "a01a0380ca3c61428c26a231f0e49a09"
+      },
+      {
+        "name": "KAB. SIDENRENG RAPPANG",
+        "value": "5a4b25aaed25c2ee1b74de72dc03c14e"
+      },
+      {
+        "name": "KAB. SINJAI",
+        "value": "f73b76ce8949fe29bf2a537cfa420e8f"
+      },
+      {
+        "name": "KAB. SOPPENG",
+        "value": "70c639df5e30bdee440e4cdf599fec2b"
+      },
+      {
+        "name": "KAB. TAKALAR",
+        "value": "28f0b864598a1291557bed248a998d4e"
+      },
+      {
+        "name": "KAB. TANA TORAJA",
+        "value": "1543843a4723ed2ab08e18053ae6dc5b"
+      },
+      {
+        "name": "KAB. TORAJA UTARA",
+        "value": "f8c1f23d6a8d8d7904fc0ea8e066b3bb"
+      },
+      {
+        "name": "KAB. WAJO",
+        "value": "e46de7e1bcaaced9a54f1e9d0d2f800d"
+      },
+      {
+        "name": "KOTA MAKASSAR",
+        "value": "b7b16ecf8ca53723593894116071700c"
+      },
+      {
+        "name": "KOTA PALOPO",
+        "value": "352fe25daf686bdb4edca223c921acea"
+      },
+      {
+        "name": "KOTA PAREPARE",
+        "value": "18d8042386b79e2c279fd162df0205c8"
+      }
+    ]
+  },
+  {
+    "provinsi": "SULAWESI TENGGARA",
+    "provValue": "02e74f10e0327ad868d138f2b4fdd6f0",
+    "kotaKab": [
+      {
+        "name": "KAB. BOMBANA",
+        "value": "816b112c6105b3ebd537828a39af4818"
+      },
+      {
+        "name": "KAB. BUTON",
+        "value": "69cb3ea317a32c4e6143e665fdb20b14"
+      },
+      {
+        "name": "KAB. BUTON SELATAN",
+        "value": "bbf94b34eb32268ada57a3be5062fe7d"
+      },
+      {
+        "name": "KAB. BUTON TENGAH",
+        "value": "4f4adcbf8c6f66dcfc8a3282ac2bf10a"
+      },
+      {
+        "name": "KAB. BUTON UTARA",
+        "value": "bbcbff5c1f1ded46c25d28119a85c6c2"
+      },
+      {
+        "name": "KAB. KOLAKA",
+        "value": "8cb22bdd0b7ba1ab13d742e22eed8da2"
+      },
+      {
+        "name": "KAB. KOLAKA TIMUR",
+        "value": "f4f6dce2f3a0f9dada0c2b5b66452017"
+      },
+      {
+        "name": "KAB. KOLAKA UTARA",
+        "value": "0d0fd7c6e093f7b804fa0150b875b868"
+      },
+      {
+        "name": "KAB. KONAWE",
+        "value": "a96b65a721e561e1e3de768ac819ffbb"
+      },
+      {
+        "name": "KAB. KONAWE KEPULAUAN",
+        "value": "1068c6e4c8051cfd4e9ea8072e3189e2"
+      },
+      {
+        "name": "KAB. KONAWE SELATAN",
+        "value": "17d63b1625c816c22647a73e1482372b"
+      },
+      {
+        "name": "KAB. KONAWE UTARA",
+        "value": "b9228e0962a78b84f3d5d92f4faa000b"
+      },
+      {
+        "name": "KAB. MUNA",
+        "value": "0deb1c54814305ca9ad266f53bc82511"
+      },
+      {
+        "name": "KAB. MUNA BARAT",
+        "value": "66808e327dc79d135ba18e051673d906"
+      },
+      {
+        "name": "KAB. WAKATOBI",
+        "value": "42e7aaa88b48137a16a1acd04ed91125"
+      },
+      {
+        "name": "KOTA BAU-BAU",
+        "value": "8fe0093bb30d6f8c31474bd0764e6ac0"
+      },
+      {
+        "name": "KOTA KENDARI",
+        "value": "41ae36ecb9b3eee609d05b90c14222fb"
+      }
+    ]
+  },
+  {
+    "provinsi": "SULAWESI TENGAH",
+    "provValue": "33e75ff09dd601bbe69f351039152189",
+    "kotaKab": [
+      {
+        "name": "KAB. BANGGAI",
+        "value": "d1f255a373a3cef72e03aa9d980c7eca"
+      },
+      {
+        "name": "KAB. BANGGAI KEPULAUAN",
+        "value": "7eacb532570ff6858afd2723755ff790"
+      },
+      {
+        "name": "KAB. BANGGAI LAUT",
+        "value": "b6f0479ae87d244975439c6124592772"
+      },
+      {
+        "name": "KAB. BUOL",
+        "value": "e0c641195b27425bb056ac56f8953d24"
+      },
+      {
+        "name": "KAB. DONGGALA",
+        "value": "f85454e8279be180185cac7d243c5eb3"
+      },
+      {
+        "name": "KAB. MOROWALI",
+        "value": "faa9afea49ef2ff029a833cccc778fd0"
+      },
+      {
+        "name": "KAB. MOROWALI UTARA",
+        "value": "3c7781a36bcd6cf08c11a970fbe0e2a6"
+      },
+      {
+        "name": "KAB. PARIGI MOUTONG",
+        "value": "25b2822c2f5a3230abfadd476e8b04c9"
+      },
+      {
+        "name": "KAB. POSO",
+        "value": "6ecbdd6ec859d284dc13885a37ce8d81"
+      },
+      {
+        "name": "KAB. SIGI",
+        "value": "18997733ec258a9fcaf239cc55d53363"
+      },
+      {
+        "name": "KAB. TOJO UNA-UNA",
+        "value": "8d7d8ee069cb0cbbf816bbb65d56947e"
+      },
+      {
+        "name": "KAB. TOLI-TOLI",
+        "value": "75fc093c0ee742f6dddaa13fff98f104"
+      },
+      {
+        "name": "KOTA PALU",
+        "value": "f74909ace68e51891440e4da0b65a70c"
+      }
+    ]
+  },
+  {
+    "provinsi": "SULAWESI UTARA",
+    "provValue": "6ea9ab1baa0efb9e19094440c317e21b",
+    "kotaKab": [
+      {
+        "name": "KAB. BOLAANG MONGONDOW",
+        "value": "66368270ffd51418ec58bd793f2d9b1b"
+      },
+      {
+        "name": "KAB. BOLAANG MONGONDOW SELATAN",
+        "value": "248e844336797ec98478f85e7626de4a"
+      },
+      {
+        "name": "KAB. BOLAANG MONGONDOW TIMUR",
+        "value": "019d385eb67632a7e958e23f24bd07d7"
+      },
+      {
+        "name": "KAB. BOLAANG MONGONDOW UTARA",
+        "value": "a49e9411d64ff53eccfdd09ad10a15b3"
+      },
+      {
+        "name": "KAB. KEPULAUAN SANGIHE",
+        "value": "ddb30680a691d157187ee1cf9e896d03"
+      },
+      {
+        "name": "KAB. KEPULAUAN SIAU TAGULANDANG BIARO",
+        "value": "2421fcb1263b9530df88f7f002e78ea5"
+      },
+      {
+        "name": "KAB. KEPULAUAN TALAUD",
+        "value": "fccb60fb512d13df5083790d64c4d5dd"
+      },
+      {
+        "name": "KAB. MINAHASA",
+        "value": "1651cf0d2f737d7adeab84d339dbabd3"
+      },
+      {
+        "name": "KAB. MINAHASA SELATAN",
+        "value": "eed5af6add95a9a6f1252739b1ad8c24"
+      },
+      {
+        "name": "KAB. MINAHASA TENGGARA",
+        "value": "a8abb4bb284b5b27aa7cb790dc20f80b"
+      },
+      {
+        "name": "KAB. MINAHASA UTARA",
+        "value": "15d4e891d784977cacbfcbb00c48f133"
+      },
+      {
+        "name": "KOTA BITUNG",
+        "value": "c203d8a151612acf12457e4d67635a95"
+      },
+      {
+        "name": "KOTA KOTAMOBAGU",
+        "value": "13f3cf8c531952d72e5847c4183e6910"
+      },
+      {
+        "name": "KOTA MANADO",
+        "value": "550a141f12de6341fba65b0ad0433500"
+      },
+      {
+        "name": "KOTA TOMOHON",
+        "value": "67f7fb873eaf29526a11a9b7ac33bfac"
+      }
+    ]
+  },
+  {
+    "provinsi": "SULAWESI BARAT",
+    "provValue": "34173cb38f07f89ddbebc2ac9128303f",
+    "kotaKab": [
+      {
+        "name": "KAB. MAJENE",
+        "value": "1a5b1e4daae265b790965a275b53ae50"
+      },
+      {
+        "name": "KAB. MAMASA",
+        "value": "9a96876e2f8f3dc4f3cf45f02c61c0c1"
+      },
+      {
+        "name": "KAB. MAMUJU",
+        "value": "9b70e8fe62e40c570a322f1b0b659098"
+      },
+      {
+        "name": "KAB. MAMUJU TENGAH",
+        "value": "d61e4bbd6393c9111e6526ea173a7c8b"
+      },
+      {
+        "name": "KAB. MAMUJU UTARA",
+        "value": "f5f8590cd58a54e94377e6ae2eded4d9"
+      },
+      {
+        "name": "KAB. POLEWALI MANDAR",
+        "value": "941e1aaaba585b952b62c14a3a175a61"
+      }
+    ]
+  },
+  {
+    "provinsi": "MALUKU",
+    "provValue": "c16a5320fa475530d9583c34fd356ef5",
+    "kotaKab": [
+      {
+        "name": "KAB. BURU",
+        "value": "9431c87f273e507e6040fcb07dcb4509"
+      },
+      {
+        "name": "KAB. BURU SELATAN",
+        "value": "49ae49a23f67c759bf4fc791ba842aa2"
+      },
+      {
+        "name": "KAB. KEPULAUAN ARU",
+        "value": "e44fea3bec53bcea3b7513ccef5857ac"
+      },
+      {
+        "name": "KAB. MALUKU BARAT DAYA",
+        "value": "821fa74b50ba3f7cba1e6c53e8fa6845"
+      },
+      {
+        "name": "KAB. MALUKU TENGAH",
+        "value": "250cf8b51c773f3f8dc8b4be867a9a02"
+      },
+      {
+        "name": "KAB. MALUKU TENGGARA",
+        "value": "42998cf32d552343bc8e460416382dca"
+      },
+      {
+        "name": "KAB. MALUKU TENGGARA BARAT",
+        "value": "d07e70efcfab08731a97e7b91be644de"
+      },
+      {
+        "name": "KAB. SERAM BAGIAN BARAT",
+        "value": "7fe1f8abaad094e0b5cb1b01d712f708"
+      },
+      {
+        "name": "KAB. SERAM BAGIAN TIMUR",
+        "value": "98b297950041a42470269d56260243a1"
+      },
+      {
+        "name": "KOTA AMBON",
+        "value": "0353ab4cbed5beae847a7ff6e220b5cf"
+      },
+      {
+        "name": "KOTA TUAL",
+        "value": "51d92be1c60d1db1d2e5e7a07da55b26"
+      }
+    ]
+  },
+  {
+    "provinsi": "MALUKU UTARA",
+    "provValue": "6364d3f0f495b6ab9dcf8d3b5c6e0b01",
+    "kotaKab": [
+      {
+        "name": "KAB. HALMAHERA BARAT",
+        "value": "428fca9bc1921c25c5121f9da7815cde"
+      },
+      {
+        "name": "KAB. HALMAHERA TENGAH",
+        "value": "f1b6f2857fb6d44dd73c7041e0aa0f19"
+      },
+      {
+        "name": "KAB. HALMAHERA UTARA",
+        "value": "68ce199ec2c5517597ce0a4d89620f55"
+      },
+      {
+        "name": "KAB. HALMAHERA SELATAN",
+        "value": "e836d813fd184325132fca8edcdfb40e"
+      },
+      {
+        "name": "KAB. KEPULAUAN SULA",
+        "value": "ab817c9349cf9c4f6877e1894a1faa00"
+      },
+      {
+        "name": "KAB. HALMAHERA TIMUR",
+        "value": "877a9ba7a98f75b90a9d49f53f15a858"
+      },
+      {
+        "name": "KAB. PULAU MOROTAI",
+        "value": "dc6a6489640ca02b0d42dabeb8e46bb7"
+      },
+      {
+        "name": "KAB. PULAU TALIABU",
+        "value": "26337353b7962f533d78c762373b3318"
+      },
+      {
+        "name": "KOTA TERNATE",
+        "value": "8e6b42f1644ecb1327dc03ab345e618b"
+      },
+      {
+        "name": "KOTA TIDORE KEPULAUAN",
+        "value": "ef575e8837d065a1683c022d2077d342"
+      },
+      {
+        "name": "KOTA SOFIFI",
+        "value": "07563a3fe3bbe7e3ba84431ad9d055af"
+      }
+    ]
+  },
+  {
+    "provinsi": "PAPUA",
+    "provValue": "182be0c5cdcd5072bb1864cdee4d3d6e",
+    "kotaKab": [
+      {
+        "name": "KAB. ASMAT",
+        "value": "2050e03ca119580f74cca14cc6e97462"
+      },
+      {
+        "name": "KAB. BIAK NUMFOR",
+        "value": "25ddc0f8c9d3e22e03d3076f98d83cb2"
+      },
+      {
+        "name": "KAB. BOVEN DIGOEL",
+        "value": "5ef0b4eba35ab2d6180b0bca7e46b6f9"
+      },
+      {
+        "name": "KAB. DEIYAI",
+        "value": "598b3e71ec378bd83e0a727608b5db01"
+      },
+      {
+        "name": "KAB. DOGIYAI",
+        "value": "74071a673307ca7459bcf75fbd024e09"
+      },
+      {
+        "name": "KAB. INTAN JAYA",
+        "value": "cfee398643cbc3dc5eefc89334cacdc1"
+      },
+      {
+        "name": "KAB. JAYAPURA",
+        "value": "d18f655c3fce66ca401d5f38b48c89af"
+      },
+      {
+        "name": "KAB. JAYAWIJAYA",
+        "value": "6ea2ef7311b482724a9b7b0bc0dd85c6"
+      },
+      {
+        "name": "KAB. KEEROM",
+        "value": "9461cce28ebe3e76fb4b931c35a169b0"
+      },
+      {
+        "name": "KAB. KEPULAUAN YAPEN",
+        "value": "f770b62bc8f42a0b66751fe636fc6eb0"
+      },
+      {
+        "name": "KAB. LANNY JAYA",
+        "value": "e1e32e235eee1f970470a3a6658dfdd5"
+      },
+      {
+        "name": "KAB. MAMBERAMO RAYA",
+        "value": "eba0dc302bcd9a273f8bbb72be3a687b"
+      },
+      {
+        "name": "KAB. MAMBERAMO TENGAH",
+        "value": "218a0aefd1d1a4be65601cc6ddc1520e"
+      },
+      {
+        "name": "KAB. MAPPI",
+        "value": "7d04bbbe5494ae9d2f5a76aa1c00fa2f"
+      },
+      {
+        "name": "KAB. MERAUKE",
+        "value": "a516a87cfcaef229b342c437fe2b95f7"
+      },
+      {
+        "name": "KAB. MIMIKA",
+        "value": "c3c59e5f8b3e9753913f4d435b53c308"
+      },
+      {
+        "name": "KAB. NABIRE",
+        "value": "854d9fca60b4bd07f9bb215d59ef5561"
+      },
+      {
+        "name": "KAB. NDUGA",
+        "value": "c410003ef13d451727aeff9082c29a5c"
+      },
+      {
+        "name": "KAB. PANIAI",
+        "value": "559cb990c9dffd8675f6bc2186971dc2"
+      },
+      {
+        "name": "KAB. PEGUNUNGAN BINTANG",
+        "value": "55a7cf9c71f1c9c495413f934dd1a158"
+      },
+      {
+        "name": "KAB. PUNCAK",
+        "value": "2f55707d4193dc27118a0f19a1985716"
+      },
+      {
+        "name": "KAB. PUNCAK JAYA",
+        "value": "1be3bc32e6564055d5ca3e5a354acbef"
+      },
+      {
+        "name": "KAB. SARMI",
+        "value": "35051070e572e47d2c26c241ab88307f"
+      },
+      {
+        "name": "KAB. SUPIORI",
+        "value": "b534ba68236ba543ae44b22bd110a1d6"
+      },
+      {
+        "name": "KAB. TOLIKARA",
+        "value": "7380ad8a673226ae47fce7bff88e9c33"
+      },
+      {
+        "name": "KAB. WAROPEN",
+        "value": "05f971b5ec196b8c65b75d2ef8267331"
+      },
+      {
+        "name": "KAB. YAHUKIMO",
+        "value": "3cf166c6b73f030b4f67eeaeba301103"
+      },
+      {
+        "name": "KAB. YALIMO",
+        "value": "cee631121c2ec9232f3a2f028ad5c89b"
+      },
+      {
+        "name": "KOTA JAYAPURA",
+        "value": "5b69b9cb83065d403869739ae7f0995e"
+      },
+      {
+        "name": "KAB. YAPEN WAROPEN",
+        "value": "2b8a61594b1f4c4db0902a8a395ced93"
+      }
+    ]
+  },
+  {
+    "provinsi": "PAPUA BARAT",
+    "provValue": "e369853df766fa44e1ed0ff613f563bd",
+    "kotaKab": [
+      {
+        "name": "KAB. FAKFAK",
+        "value": "b5b41fac0361d157d9673ecb926af5ae"
+      },
+      {
+        "name": "KAB. KAIMANA",
+        "value": "285e19f20beded7d215102b49d5c09a0"
+      },
+      {
+        "name": "KAB. MANOKWARI",
+        "value": "b337e84de8752b27eda3a12363109e80"
+      },
+      {
+        "name": "KAB. MANOKWARI SELATAN",
+        "value": "e8c0653fea13f91bf3c48159f7c24f78"
+      },
+      {
+        "name": "KAB. MAYBRAT",
+        "value": "ff4d5fbbafdf976cfdc032e3bde78de5"
+      },
+      {
+        "name": "KAB. PEGUNUNGAN ARFAK",
+        "value": "2d6cc4b2d139a53512fb8cbb3086ae2e"
+      },
+      {
+        "name": "KAB. RAJA AMPAT",
+        "value": "389bc7bb1e1c2a5e7e147703232a88f6"
+      },
+      {
+        "name": "KAB. SORONG",
+        "value": "e2230b853516e7b05d79744fbd4c9c13"
+      },
+      {
+        "name": "KAB. SORONG SELATAN",
+        "value": "087408522c31eeb1f982bc0eaf81d35f"
+      },
+      {
+        "name": "KAB. TAMBRAUW",
+        "value": "a760880003e7ddedfef56acb3b09697f"
+      },
+      {
+        "name": "KAB. TELUK BINTUNI",
+        "value": "10a7cdd970fe135cf4f7bb55c0e3b59f"
+      },
+      {
+        "name": "KAB. TELUK WONDAMA",
+        "value": "3dc4876f3f08201c7c76cb71fa1da439"
+      },
+      {
+        "name": "KOTA SORONG",
+        "value": "59b90e1005a220e2ebc542eb9d950b1e"
+      }
+    ]
+  }
+]
